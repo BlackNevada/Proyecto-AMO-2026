@@ -1,0 +1,9 @@
+# This file contains information about inputs as read by the program
+
+ Population size = 120
+ Number of generations = 1000
+ Number of objective functions = 2
+ Probability of crossover = 0.000000e+00
+ Probability of mutation = 2.000000e-01
+ Seed for random number generator = 5.000000e-01
+ Array size = 200
