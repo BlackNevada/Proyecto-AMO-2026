@@ -114,5 +114,4 @@ def main():
             print(f"Generado {nombre_salida}")
 
 
-if __name__ == "__main__":
-    main()
+main()
